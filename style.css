@@ -1,0 +1,83 @@
+:root {
+  --bg: #f9fafb;
+  --text: #111111;
+  --muted: #6b6b70;
+  --accent: #ff5a2e;
+  --card: #ffffff;
+  --line: rgba(0, 0, 0, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131313;
+    --text: #f2f2f2;
+    --muted: #9a9aa0;
+    --card: #202123;
+    --line: rgba(255, 255, 255, 0.12);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans", "Helvetica Neue", sans-serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+
+nav {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 28px 0 6px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.mail {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
